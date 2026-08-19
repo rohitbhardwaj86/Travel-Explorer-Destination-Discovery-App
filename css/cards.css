@@ -1,0 +1,43 @@
+.card-heading {
+    margin-left: 80px;
+    margin-top: 100px;
+    color: #1F2933;
+}
+.destinations {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 100px;
+    gap: 20px;
+}
+
+.card {
+    width: 200px; 
+    height: 320px; 
+    border-radius: 7px;
+    background-color: #0F766E;   
+    color: #1F2933;
+    padding-bottom: 5px;
+}
+.card img {
+    width: 190px;
+    height: 230px;
+    border-radius: 18px;
+    padding: 5px 0 5px 8px;
+}
+.location {
+    margin-left: 20px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.card button {
+    width: 140px;
+    margin-left: 20px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    background-color: #F4B942;
+    color: #1F2933;
+    height: 40px;
+}

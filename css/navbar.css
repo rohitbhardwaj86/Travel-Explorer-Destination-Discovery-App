@@ -1,0 +1,33 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    gap: 60px;
+    height: 100px;
+    padding: 0 40px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    list-style-type: none;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 500;
+}

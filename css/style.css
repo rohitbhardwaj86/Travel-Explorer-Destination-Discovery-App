@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+:root {
+    /* Brand */
+    --color-primary: #123047;
+    --color-secondary: #0F766E;
+    --color-accent: #F4B942;
+
+    /* Surfaces */
+    --color-background: #F8F6F1;
+    --color-surface: #FFFFFF;
+
+    /* Text */
+    --color-text: #1F2933;
+    --color-text-muted: #64748B;
+
+    /* UI */
+    --color-border: #E2E8F0;
+    --color-danger: #E74C3C;
+}
+body {
+    background-color: var(--color-background);
+}
+
+/* Hero Section */
+
+.hero-img {
+    height: 800px;
+    width: 100%;
+    background-image: url("/assets/images/hero-img.webp");
+    background-size: cover;
+    opacity: 0.9;
+}
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 250px;
+}
+.hero-section > span:nth-child(1){
+    font-size: 4rem;
+    color: white;
+}
+.hero-section > span:nth-child(2) {
+    font-size: 2rem;
+    color: white;
+}
+.search-bar {
+    width: 550px;
+    height: 40px;
+}
+.search-bar input {
+    width: 400px;
+    height: 100%;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    background-color: rgb(198, 196, 196);
+    color: var(--color-text);
+    padding-left: 20px;
+}
+
+.search-bar button {
+    width: 120px;
+    height: 100%;
+    margin-left: 12px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-weight: 600;
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+/* Why Travel Explorer? */
+.reason-card {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    padding-bottom: 40px;
+}
+.reason-card span {
+    font-size: 3rem;
+    font-weight: 600;
+}
+.reasons {
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+    color: var(--color-surface);
+}
+.reason {
+    width: 170px;
+    font-size: 1.2rem;
+}
+.reason i {
+    padding-left: 40px;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+.reason p {
+    margin-bottom: 15px;
+}
+/* Call to Action */
+.actions {
+    margin: 100px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+.actions > p:nth-child(1) {
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+.actions > p:nth-child(2){
+    font-size: 1.5rem;
+    color: var(--color-text);
+    font-weight: 450;
+}
+.btn {
+    width: 200px;
+    height: 45px;
+    background-color: var(--color-accent);
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+    color: var(--color-text);
+    font-weight: 700;
+}
+
+/* footer */
+.footer {
+    background-color: var(--color-text-muted);
+    padding: 30px;
+    color: var(--color-surface);
+}
+.footer > div:nth-child(1){
+    display: flex;
+    gap: 5px;
+    font-size: 1.5rem;
+}
+.footer > div:nth-child(1) p {
+    font-size: 1.7rem;
+    font-weight: 600;
+}
+.footer > div:nth-child(2){
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+    width: 70%;
+}
+.links ul {
+    list-style-type: none;
+}
+.links ul li {
+    margin-bottom: 5px;
+}
+.links ul li a {
+    color: var(--color-surface);
+}
+.links > ul:nth-child(3) li {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 7px;
+}
