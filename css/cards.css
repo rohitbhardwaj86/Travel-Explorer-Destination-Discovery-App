@@ -41,3 +41,14 @@
     color: #1F2933;
     height: 40px;
 }
+
+/* explore page */
+.explore-heading {
+    margin-left: 161px;
+    color:#1F2933;
+}
+.exp-dest {
+    flex-wrap: wrap;
+    width: 900px;
+    margin: 40px auto;
+}
