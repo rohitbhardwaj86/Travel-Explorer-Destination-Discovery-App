@@ -226,3 +226,33 @@ body {
 .exp-foot {
     margin-top: 100px;
 }
+
+/* destinations page */
+.des-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    color: var(--color-text);
+}
+.des-header > p:nth-child(1){
+    font-size: 3rem;
+}
+.des-header > p:nth-child(2){
+    font-size: 2rem;
+}
+.des-header button {
+    font-size: 1.2rem;
+    background-color: var(--color-accent);
+    width: 200px;
+    height: 48px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-top: 10px;
+}
+
+/*utility classes */
+.mt-100 {
+    margin-top: 100px;
+}
